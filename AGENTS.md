@@ -8,7 +8,7 @@ This public repository is a fork of https://github.com/FCSC/wrs_gazebo_worlds, a
 It holds no code and no node.
 
 - `worlds/wrs_fcsc2020.world`: The world, which includes the models by name.
-- `models/<name>/`: One model per folder, with `model.config`, `model.sdf`, and its mesh under `meshes/`.
+- `models/<name>/`: One model per folder, with `model.config`, `model.sdf`, and its mesh under `meshes/`, apart from the floors and walls that `model.sdf` draws as a plain box or cylinder.
 - `sources/wrs_fcsc2020.3dm`: The CAD file of the meshes, for Rhinoceros.
 
 ## 🛡️ Model Rules
@@ -33,7 +33,7 @@ It holds no code and no node.
 - Work on `dev`, and start a branch from the latest `dev` of the remote only for unattended work or when the owner asks for one, named `<type>/<description>` with a description that opens with an imperative verb, such as `fix/update-readme-links`, and leave the older branches of the remote alone.
 - Never push to `main` directly, since `main` holds the stable version and receives `dev` only when the owner asks.
 - Treat `main` and `dev` as the branches of the owner in this fork, since the original repository keeps `master` as its default branch.
-- Leave `master` in the submodule commands of `README.md`, since they clone `naripa/wrs_gazebo_worlds` on GitLab and not this fork.
+- Leave `master` in the submodule commands of `README.md`, since they do not clone this fork.
 - Never put a secret, such as a token, a password, or an API key, in a tracked file, a commit message, or a log.
 - Change only what was asked, match the style of the file, and never reformat a line that the change does not touch.
 - Write documentation and comments in US English, with one sentence per line, code in backticks, and no em dash, en dash, or semicolon in prose.
