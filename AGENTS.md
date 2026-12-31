@@ -40,4 +40,7 @@ It holds no code and no node.
 - Keep every working file, such as a script, a download, a log, or a draft, in the folder `_tmp/` at the root of the repository, which Git ignores, and never in `/tmp`, in another folder outside the repository, or in the scratch folder that an agent proposes, since a restart of the computer can erase them.
 - Empty `_tmp/` once its content has served, and move out first whatever is worth keeping.
 - Write documentation and comments in US English, with one sentence per line, code in backticks, and no em dash, en dash, or semicolon in prose.
+- Link every mention of a section or a page to it, with its title as the text of the link, such as `[Branch Names](#branch-names)` in the same file and `[Branch Names](source-code.md#branch-names)` from another file.
+- Write the address of a section as its heading in lowercase, with a hyphen for each space and without punctuation or emoji, so that `## 🔐 Signing Key` gives `#-signing-key`.
+- Copy the address of a section from its rendered page when the emoji of its heading is one such as `⚙️` or `🗂️`, since such an emoji leaves an invisible character in the address.
 - Keep `README.md` true to what the repository holds today, and say plainly what was not checked.
