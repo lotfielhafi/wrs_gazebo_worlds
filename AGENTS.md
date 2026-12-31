@@ -36,5 +36,7 @@ It holds no code and no node.
 - Leave `master` in the submodule commands of `README.md`, since they do not clone this fork.
 - Never put a secret, such as a token, a password, or an API key, in a tracked file, a commit message, or a log.
 - Change only what was asked, match the style of the file, and never reformat a line that the change does not touch.
+- Keep every working file, such as a script, a download, a log, or a draft, in the folder `_tmp/` at the root of the repository, which Git ignores, and never in `/tmp`, in another folder outside the repository, or in the scratch folder that an agent proposes, since a restart of the computer can erase them.
+- Empty `_tmp/` once its content has served, and move out first whatever is worth keeping.
 - Write documentation and comments in US English, with one sentence per line, code in backticks, and no em dash, en dash, or semicolon in prose.
 - Keep `README.md` true to what the repository holds today, and say plainly what was not checked.
