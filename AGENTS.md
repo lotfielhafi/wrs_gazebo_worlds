@@ -30,8 +30,9 @@ It holds no code and no node.
 - Treat a permission as given for one change only, and leave every other change in the working tree for the owner to review.
 - Match the commit messages of the history, which are one imperative sentence that opens with a capital and has no type prefix, such as `Adjust model materials`.
 - Close a commit written by an agent with `Co-authored-by: <agent and model> <noreply address>` after a blank line, while the owner stays the author.
-- Work on `dev`, and start a branch from the latest `dev` of the remote only for unattended work or when the owner asks for one, named `<type>/<description>` with a description that opens with an imperative verb, such as `fix/update-readme-links`, and leave the older branches of the remote alone.
-- Never push to `main` directly, since `main` holds the stable version and receives `dev` only when the owner asks.
+- Never delete `main` or `dev`, the two permanent and protected branches.
+- Work on `dev`, the principal working branch, and start a branch from the latest `dev` of the remote only for unattended work or when the owner asks for one, named `<type>/<description>` with a description that opens with an imperative verb, such as `fix/update-readme-links`, and leave the older branches of the remote alone.
+- Never push to `main` directly, since `main` is the default branch, holds the stable version, and receives `dev` only when the owner asks.
 - Treat `main` and `dev` as the branches of the owner in this fork, since the original repository keeps `master` as its default branch.
 - Leave `master` in the submodule commands of `README.md`, since they do not clone this fork.
 - Never put a secret, such as a token, a password, or an API key, in a tracked file, a commit message, or a log.
